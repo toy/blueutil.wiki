@@ -1,9 +1,7 @@
 Welcome to the blueutil wiki!
 
 
-## Instuctions to create a keyboard shortcut that toggles bluetooth:
-
-### MacOS:
+### Instuctions to create a keyboard shortcut that toggles bluetooth:
 
 Install blueutil 
 Start Automator, and create a new Quick Action (Service).
@@ -17,11 +15,3 @@ Test run it using the Run button (top right).
 Save it, giving it a service name you can remember.
 Go to System Preferences -> Keyboard, and go to the Shortcuts tab
 Go to the Services section, and scroll down to General - you should find your service there. If you select the line, you can click "add shortcut" and give it a keyboard shortcut.
-
-### Linux:
-
-TODO
-
-### Windows:
-
-TODO
